@@ -1,0 +1,14 @@
+{
+  "name": "playwright-typescript-login-automation",
+  "private": true,
+  "scripts": {
+    "login": "ts-node tests/login.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "dotenv": "^16.4.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
